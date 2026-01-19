@@ -42,6 +42,6 @@ Online Ready for Work Programme – University of Pretoria
 
 📫 Let’s Connect
 
-LinkedIn: (you’ll add this later)
+LinkedIn: linkedin.com/in/unathi-solomon-b11818262
 
 Email: nathi3solomon@gmail.com
