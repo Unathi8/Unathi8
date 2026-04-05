@@ -35,6 +35,7 @@ Here are some of the projects I’m most proud of:
 📜 Certifications
 
 Microsoft Certified: Power BI Data Analyst Associate (in progress)
+Google Data Analytics Professional Certificate (in progress)
 
 Behavioural Aspects of Project Management – University of Pretoria
 
