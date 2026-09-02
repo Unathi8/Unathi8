@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-🎓 BCom Informatics (Information Systems & Business Management) student
+🎓 BCom Informatics (Information Systems) student
 📊 Aspiring Data Analyst | Power BI • Python • SQL
 🚀 On a structured path from Data Analytics → Data Science
 
@@ -22,27 +22,8 @@ Tools: Git & GitHub, Jira, Visual Studio, VS Code
 
 Here are some of the projects I’m most proud of:
 
-📊 Student Budget & Spending Analysis (Power BI + Python)
-
-🛒 Retail Sales Performance Dashboard (Power BI)
-
-🎓 Student Performance Analysis (Python)
-
-📈 Data Jobs Market Analysis (Python)
-
 ➡️ See pinned repositories below for full project details.
-
-📜 Certifications
-
-Microsoft Certified: Power BI Data Analyst Associate (in progress)
-Google Data Analytics Professional Certificate (in progress)
-
-Behavioural Aspects of Project Management – University of Pretoria
-
-Online Ready for Work Programme – University of Pretoria
 
 📫 Let’s Connect
 
 LinkedIn: linkedin.com/in/unathi-solomon-b11818262
-
-Email: nathi3solomon@gmail.com
